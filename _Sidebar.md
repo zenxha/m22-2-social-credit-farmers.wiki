@@ -1,6 +1,7 @@
 **Wiki**
 
 - [Home](https://github.com/zenxha/m22-2-social-credit-farmers/wiki)
+- [Policy Document](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Policy-Document)
 
 **Weekly Progress**
 - [Week 0 Organize and Design](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Week-0)
