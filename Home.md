@@ -9,4 +9,4 @@
 |Komay|zenxha||[Scrum Board](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1?card_filter_query=assignee%3Apurplebears321)|[Profile](https://github.com/zenxha)|
 |Nick|ncrxue|[Scrum Board](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1?card_filter_query=assignee%ncrxue)|[Commits](https://github.com/zenxha/m22-2-social-credit-farmers/commits?author=ncrxue)|[Profile](https://github.com/ncrxue)|
 |Tanmay|TMarwah||||
-|Vroop|||||
+|Roop|||||
