@@ -1,3 +1,12 @@
 # Welcome to the m22-2-social-credit-farmers wiki!
 
 ![+15 Social Credit](https://wompampsupport.azureedge.net/fetchimage?siteId=7575&v=2&jpgQuality=100&width=700&url=https%3A%2F%2Fi.kym-cdn.com%2Fentries%2Ficons%2Foriginal%2F000%2F027%2F195%2Fcover10.jpg)
+
+## Contributor Data
+|Name|Username|Scrumboard Tasks|Commits|Profile|
+|:----:|:----:|:----:|:----:|:----:|
+|Allen|purplebears321|[Scrum Board](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1?card_filter_query=assignee%3Apurplebears321)|[Commits](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1?card_filter_query=assignee%3Apurplebears321) (purplebears321 - Allen)|[Profile](https://github.com/purplebears321)|
+|Komay|Zenxha|||[Profile](https://github.com/zenxha)|
+|Nick|ncrxue||||
+|Tanmay|TMarwah||||
+|Vroop|||||
