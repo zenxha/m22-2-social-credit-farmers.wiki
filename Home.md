@@ -5,7 +5,7 @@
 ## Contributor Data
 |Name|Username|Scrumboard Tasks|Commits|Profile|
 |:----:|:----:|:----:|:----:|:----:|
-|Allen|purplebears321|[Scrum Board](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1?card_filter_query=assignee%3Apurplebears321)|[Commits](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1?card_filter_query=assignee%3Apurplebears321) (purplebears321 - Allen)|[Profile](https://github.com/purplebears321)|
+|Allen|purplebears321|[Scrum Board](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1?card_filter_query=assignee%3Apurplebears321)|[Commits](https://github.com/zenxha/m22-2-social-credit-farmers/commits?author=purplebears321) (purplebears321 - Allen)|[Profile](https://github.com/purplebears321)|
 |Komay|Zenxha|||[Profile](https://github.com/zenxha)|
 |Nick|ncrxue||||
 |Tanmay|TMarwah||||
