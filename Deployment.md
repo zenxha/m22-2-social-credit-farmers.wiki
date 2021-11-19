@@ -1,5 +1,7 @@
+Deployment
+
 <details>
-<summary>How do I dropdown?</summary>
+<summary>Setup Process?</summary>
 <br>
-This is how you dropdown.
+This is how I set up our deployment.
 </details>
