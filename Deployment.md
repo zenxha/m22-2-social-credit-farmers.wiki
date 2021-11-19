@@ -17,7 +17,13 @@ This is how I set up our Ubuntu OS.
 <h2>Java Web App Setup</h2>
 
 <details>
-<summary>Java Setup and Initial Build Test</summary>
+<summary>Git </summary>
+<br>
+This is how I set up our deployment.
+</details>
+
+<details>
+<summary>Repo Setup and Initial Build Test</summary>
 <br>
 This is how I set up our deployment.
 </details>
