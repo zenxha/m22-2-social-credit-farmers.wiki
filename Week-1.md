@@ -6,6 +6,7 @@ Brain Write:
 > test
 - Komay Ideas
 > - Have player score show up in navbar
+> - Have a button that saves player score to database
 tetst
 - Tanmay Ideas
 > - Maybe we can create goals and after reaching a certain number of credits you get a bonus
