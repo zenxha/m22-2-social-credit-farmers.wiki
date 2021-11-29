@@ -5,7 +5,8 @@ Brain Write:
 - Allen ideas:
 > test
 - Komay Ideas
-> test
+> - Have player score show up in navbar
+tetst
 - Tanmay Ideas
 > test
 - Vroop Ideas
