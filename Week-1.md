@@ -16,6 +16,8 @@ tetst
 > - Maybe we can create goals and after reaching a certain number of credits you get a bonus
 - Vroop Ideas
 > test
+- Nicholas Ideas
+> Database of users' scores
 
 Wireframe:
 - About Us Wireframe Page
