@@ -3,7 +3,10 @@
 ### Design
 Brain Write:
 - Allen ideas:
-> test
+> Create a quiz section for user to collect points for the website
+> Points are consistent throughout the website
+> Page for user to access their point values easily
+> User can use points for rewards offered in our site
 - Komay Ideas
 > - Have player score show up in navbar
 > - Have a button that saves player score to database
