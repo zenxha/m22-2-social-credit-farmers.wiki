@@ -8,7 +8,7 @@ Brain Write:
 > - Have player score show up in navbar
 tetst
 - Tanmay Ideas
-> test
+> - Maybe we can create goals and after reaching a certain number of credits you get a bonus
 - Vroop Ideas
 > test
 
