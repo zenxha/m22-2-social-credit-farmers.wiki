@@ -14,6 +14,8 @@ Brain Write:
 tetst
 - Tanmay Ideas
 > - Maybe we can create goals and after reaching a certain number of credits you get a bonus
+> - Shop items should have set quantities that prevent users from buying after a certain amount
+> - Admin panel can allow for items to be published to the shop
 - Vroop Ideas
 > test
 - Nicholas Ideas
