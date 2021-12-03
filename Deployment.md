@@ -1,6 +1,38 @@
 <h1>Deploying a Java Web Application On An Nginx Web Server Using Maven</h1>
 
-<h2>Hardware Setup Process</h2>
+<h2>Plans</h2>
+Initial deploy complete by Dec. 10th
+
+<h2>updating deployment</h2>
+
+Verify deployment by 10 PM before submitting build to Mortensen
+
+<details>
+<summary>pull project</summary>
+<br>
+git pull
+</details>
+
+<details>
+<summary>rebuild project</summary>
+<br>
+____________
+</details>
+
+<details>
+<summary>restart code service</summary>
+<br>
+_____________
+</details>
+
+<details>
+<summary>restart homesite service</summary>
+<br>
+_____________
+</details>
+
+
+<h3>Hardware Setup Process</h3>
 
 <details>
 <summary>Choosing a method of deployment</summary>
