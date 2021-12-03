@@ -3,8 +3,9 @@
 <h2>Plans</h2>
 Initial deploy complete by Dec. 10th
 
-<h2>updating deployment</h2>
+<h2>Updating Deployment</h2>
 
+Deploy Weekly releases for grading
 Verify deployment by 10 PM before submitting build to Mortensen
 
 <details>
