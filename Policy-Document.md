@@ -8,6 +8,7 @@
 ### Contributions
 - Contributors will pull the project onto their own machines to make their edits to the project
 - Contributions will be pushed to main branch and used in deployment of project
+- Contributors are responsible for notifying deployer on changes to project to update on the RPI
 
 ### Timebox/Documentation
 - This will be done with the Wiki
