@@ -19,7 +19,17 @@ tetst
 - Vroop Ideas
 > test
 - Nicholas Ideas
-> Database of users' scores
+> 10 to 12 Key Ideas:
+> - Shop to spend credits
+> - Profile pages
+> - Stats page
+> - search users
+> - quiz
+> - login
+> - games
+> - exchange points
+> - database
+> - make an api for others to use
 
 Wireframe:
 - About Us Wireframe Page
