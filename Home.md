@@ -5,8 +5,8 @@
 ## Contributor Data
 |Name|Username|Scrumboard Tasks|Commits|Profile|
 |:----:|:----:|:----:|:----:|:----:|
-|Allen|purplebears321|[Scrum Board](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1?card_filter_query=assignee%3Apurplebears321)|[Commits](https://github.com/zenxha/m22-2-social-credit-farmers/commits?author=purplebears321) (purplebears321 - Allen)|[Profile](https://github.com/purplebears321)|
-|Komay|zenxha|[Scrum Board](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1?card_filter_query=assignee%3Azenxha)|[Commits](https://github.com/zenxha/m22-2-social-credit-farmers/commits?author=zenxha)|[Profile](https://github.com/zenxha)|
-|Nick|ncrxue|[Scrum Board](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1?card_filter_query=assignee%ncrxue)|[Commits](https://github.com/zenxha/m22-2-social-credit-farmers/commits?author=ncrxue)|[Profile](https://github.com/ncrxue)|
-|Tanmay|TMarwah|[Scrum Board](https://github.com/zenxha/m22-2-social-credit-farmers/issues/4)|[Commits](https://github.com/zenxha/m22-2-social-credit-farmers/commits?author=tmarwah)|[Profile](https://github.com/TMarwah)|
-|Roop|||||
+|Allen - Scrum Leader|purplebears321|[Scrum Board](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1?card_filter_query=assignee%3Apurplebears321)|[Commits](https://github.com/zenxha/m22-2-social-credit-farmers/commits?author=purplebears321)|[Profile](https://github.com/purplebears321)|
+|Komay - UI Lead|zenxha|[Scrum Board](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1?card_filter_query=assignee%3Azenxha)|[Commits](https://github.com/zenxha/m22-2-social-credit-farmers/commits?author=zenxha)|[Profile](https://github.com/zenxha)|
+|Nick - Technical Officer|ncrxue|[Scrum Board](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1?card_filter_query=assignee%ncrxue)|[Commits](https://github.com/zenxha/m22-2-social-credit-farmers/commits?author=ncrxue)|[Profile](https://github.com/ncrxue)|
+|Tanmay - Github Assets|TMarwah|[Scrum Board](https://github.com/zenxha/m22-2-social-credit-farmers/issues/4)|[Commits](https://github.com/zenxha/m22-2-social-credit-farmers/commits?author=tmarwah)|[Profile](https://github.com/TMarwah)|
+|Roop - Deployment Manager|||||
