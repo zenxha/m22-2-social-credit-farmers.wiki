@@ -1,5 +1,5 @@
 ## Team
-- README quality, release day policies, Scrum Board to week after break
+- [README timebox](https://github.com/zenxha/m22-2-social-credit-farmers/blob/master/README.md), [project policies](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Policy-Document), [Scrum Board](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1) to week after break
 - Deployed Web Site
 ## Individual
 ### Allen
