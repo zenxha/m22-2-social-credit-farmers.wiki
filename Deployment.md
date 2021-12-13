@@ -60,9 +60,9 @@ I went through this entire process because at the time it seemed easier than set
 <h2>Java Web App Setup</h2>
 
 <details>
-<summary>Git pull</summary>
+<summary>Clone the Repo</summary>
 <br>
-Pull the Project and place it in a directory with the same name as the repo.
+git clone https://github.com/zenxha/m22-2-social-credit-farmers.git.
 </details>
 
 <details>
