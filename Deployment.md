@@ -1,7 +1,8 @@
 <h1>Deploying a Java Web Application On An Nginx Web Server Using Maven</h1>
 
 <h2>Plans</h2>
-Initial deploy complete by Dec. 10th
+Initial deploy complete
+URL added, Subdomains Setup, Certbot executed, Dual Deploy Implemented, all by Dec. 10th
 
 <h2>Updating Deployment</h2>
 
@@ -38,21 +39,27 @@ _____________
 <details>
 <summary>Choosing a method of deployment</summary>
 <br>
-This is how I set up our deployment machine.
+I chose to use an old laptop that was originally running Windows 8. It was power efficient and relatively small.
 </details>
 
 <details>
 <summary>Choosing an Operating System and Installing it</summary>
 <br>
-This is how I set up our Ubuntu OS.
+I chose to use Ubuntu because I have Prior experience using it and setting it up. It is easy to use and very similar to Raspbian OS. I downloaded Rufus and used it to burn a ubuntu ISO into a USB Flash Drive. I then used the USB installation key to reformat the drive for Ubuntu.
+</details>
+
+<details>
+<summary>Why I chose to use this method</summary>
+<br>
+I went through this entire process because at the time it seemed easier than setting up an EC2 instance in AWS. I also didn't want to buy a raspberry pi at the time.
 </details>
 
 <h2>Java Web App Setup</h2>
 
 <details>
-<summary>Git </summary>
+<summary>Git pull</summary>
 <br>
-This is how I set up our deployment.
+Pull the Project and place it in a directory with the same name as the repo.
 </details>
 
 <details>
