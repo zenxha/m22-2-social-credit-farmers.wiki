@@ -18,19 +18,22 @@ git pull
 <details>
 <summary>rebuild project</summary>
 <br>
-____________
+mvn -N io.takari:maven:wrapper
+./mvnw package
 </details>
 
 <details>
 <summary>restart code service</summary>
 <br>
-_____________
+sudo systemctl restart m222.service
+sudo systemctl status m222.service
 </details>
 
 <details>
 <summary>restart homesite service</summary>
 <br>
-_____________
+sudo systemctl restart nginx.service
+sudo systemctl status nginx.service
 </details>
 
 
