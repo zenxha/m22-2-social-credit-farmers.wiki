@@ -8,3 +8,4 @@
 - [Week 0 Organize and Design](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Week-0)
 - [Week 1 Project Approval](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Week-1)
 - [Week 2 Home Pages](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Week-2-Homepage)
+- [Week 3 WIP Project Review](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Week-3-WIP-Project-Review)
