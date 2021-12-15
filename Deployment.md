@@ -19,6 +19,7 @@ git pull
 <summary>rebuild project</summary>
 <br>
 mvn -N io.takari:maven:wrapper
+
 ./mvnw package
 </details>
 
@@ -33,7 +34,8 @@ sudo systemctl status m222.service
 <details>
 <summary>restart homesite service</summary>
 <br>
-sudo systemctl restart nginx.service \n
+sudo systemctl restart nginx.service
+
 sudo systemctl status nginx.service
 </details>
 
