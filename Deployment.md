@@ -25,7 +25,8 @@ mvn -N io.takari:maven:wrapper
 <details>
 <summary>restart code service</summary>
 <br>
-sudo systemctl restart m222.service \n
+sudo systemctl restart m222.service
+
 sudo systemctl status m222.service
 </details>
 
