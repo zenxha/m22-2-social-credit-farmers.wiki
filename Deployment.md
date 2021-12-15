@@ -25,14 +25,14 @@ mvn -N io.takari:maven:wrapper
 <details>
 <summary>restart code service</summary>
 <br>
-sudo systemctl restart m222.service
+sudo systemctl restart m222.service \n
 sudo systemctl status m222.service
 </details>
 
 <details>
 <summary>restart homesite service</summary>
 <br>
-sudo systemctl restart nginx.service
+sudo systemctl restart nginx.service \n
 sudo systemctl status nginx.service
 </details>
 
