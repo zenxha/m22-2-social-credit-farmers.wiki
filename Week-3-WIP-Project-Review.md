@@ -1,14 +1,14 @@
 ## Team ## 
 - Design Manager (Komay) showing Bootstrap layouts, and at least 3 frontend screens screens with design/functionality toward Project Theme.
-- Scrum Master (Allen) overview of progress using GitHub README, Tickets (Completed and Backlog), and Wiki.  Show expected backlog when returning from Winter Break.
+- Scrum Master (Allen) overview of progress using [GitHub README](https://github.com/zenxha/m22-2-social-credit-farmers#readme), [Tickets](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1) (Completed and Backlog), and [Wiki](https://github.com/zenxha/m22-2-social-credit-farmers/wiki).  Show expected backlog when returning from Winter Break.
 - Technical officer (Nick) highlighting the ability to access data Asynchronously and a Database with CRUD operations integrated into a page of the project.
 - Deployment manager (Roop) showing Web Site running from URL (https), and demonstrating the process to perform an update.
 - GitHub admin (Tanmay) highlighting commits and/or pull requests completed by each individual.
 
 ## Individual About Page Updates ##
 Allen
-- Unit #2 FRQ online
-- Unit #3 FRQ online
+- [Unit #2 FRQ](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1#card-74517582) online
+- [Unit #3 FRQ](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1#card-74850235) online
 
 Komay
 - Unit #2 FRQ online
