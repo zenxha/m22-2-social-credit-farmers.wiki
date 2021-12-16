@@ -15,8 +15,8 @@ Komay
 - Unit #3 FRQ online
 
 Tanmay
-- Unit #2 FRQ online
-- Unit #3 FRQ online
+- [Unit #2 FRQ](https://github.com/zenxha/m22-2-social-credit-farmers/blob/master/src/main/java/com/social_credit_farming/controllers/FRQController.java) online
+- [Unit #3 FRQ](https://github.com/zenxha/m22-2-social-credit-farmers/blob/master/src/main/java/com/social_credit_farming/controllers/Unit3TM.java) online
 
 Nick
 - Unit #2 FRQ online
