@@ -8,8 +8,8 @@
 >- [Tickets](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1) (Completed and Backlog) 
 >- [Wiki](https://github.com/zenxha/m22-2-social-credit-farmers/wiki)
 - Technical officer (Nick) tangibles:
->- [Runtime]()
->- [View]()
+>- [Runtime](http://localhost:8080/data/score)
+>- [View](https://github.com/zenxha/m22-2-social-credit-farmers/blob/master/src/main/java/com/social_credit_farming/data/SQL/Score.java)
 >- [Control](https://github.com/zenxha/m22-2-social-credit-farmers/blob/master/src/main/java/com/social_credit_farming/data/ScoreSqlMvcController.java)
 >- [Model SQL](https://github.com/zenxha/m22-2-social-credit-farmers/blob/master/src/main/java/com/social_credit_farming/data/SQL/ScoreSqlRepository.java)
 >- [Model JPA](https://github.com/zenxha/m22-2-social-credit-farmers/blob/master/src/main/java/com/social_credit_farming/data/SQL/ScoreJpaRepository.java)
