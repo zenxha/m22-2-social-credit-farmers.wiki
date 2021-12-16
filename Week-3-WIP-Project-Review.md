@@ -1,8 +1,8 @@
 ## Team ## 
 - Design Manager (Komay) showing Bootstrap [layouts](https://github.com/zenxha/m22-2-social-credit-farmers/blob/6f721dbead6b81d8136aec6bc470e9fac8895661/src/main/resources/templates/homesite/shop.html#L30-L67), and at least 3 frontend screens screens with design/functionality toward Project Theme.
->- [Frontend Screen 1](76.176.48.196:8080/shop) (Bootstrap cards on grid)
->- [Frontend Screen 2](76.176.48.196:8080/quiz) (Bootstrap jumbotron and modal on grid) 
->- [Frontend Screen 3](76.176.48.196:8080/about/komay) (Bootstrap columns and img-fluid class)
+>- [Frontend Screen 1](http://76.176.48.196:8080/shop) (Bootstrap cards on grid)
+>- [Frontend Screen 2](http://76.176.48.196:8080/quiz) (Bootstrap jumbotron and modal on grid) 
+>- [Frontend Screen 3](http://76.176.48.196:8080/about/komay) (Bootstrap columns and img-fluid class)
 - Scrum Master (Allen) tangibles:
 >- [GitHub README](https://github.com/zenxha/m22-2-social-credit-farmers#readme)
 >- [Tickets](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1) (Completed and Backlog) 
