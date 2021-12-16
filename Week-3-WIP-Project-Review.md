@@ -11,8 +11,8 @@ Allen
 - [Unit #3 FRQ](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1#card-74850235) online
 
 Komay
-- Unit #2 FRQ online
-- Unit #3 FRQ online
+- [Unit #2 FRQ](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1#card-74517582) online
+- [Unit #3 FRQ](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1#card-74850235) online 
 
 Tanmay
 - [Unit #2 FRQ](https://github.com/zenxha/m22-2-social-credit-farmers/blob/master/src/main/java/com/social_credit_farming/controllers/FRQController.java) online
