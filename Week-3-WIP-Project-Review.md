@@ -17,8 +17,8 @@
 
 ## Individual About Page Updates ##
 Allen
-- [Unit #2 FRQ](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1#card-74517582) online
-- [Unit #3 FRQ](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1#card-74850235) online
+- Unit #2 FRQ [Code Ticket](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1#card-74517582) [Runtime](http://76.176.48.196:8080/cb/insert) 
+- Unit #3 FRQ [Code Ticket](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1#card-74850235) [Runtime](http://76.176.48.196:8080/cb/unit3)
 
 Komay
 - [Unit #2 FRQ](https://github.com/zenxha/m22-2-social-credit-farmers/projects/1#card-74517582) online
