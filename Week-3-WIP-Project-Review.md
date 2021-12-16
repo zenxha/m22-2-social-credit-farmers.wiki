@@ -7,6 +7,8 @@
 - Technical officer (Nick) highlighting the ability to access data Asynchronously and a Database with CRUD operations integrated into a page of the project.
 - Deployment manager (Roop) showing Web Site running from URL (https), and demonstrating the process to perform an update.
 - GitHub admin (Tanmay) highlighting [commits](https://github.com/zenxha/m22-2-social-credit-farmers/graphs/contributors) and/or pull requests completed by each individual.
+[Commit, pull request procedure](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Policy-Document)
+[Branching procedure](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Policy-Document)
 
 ## Individual About Page Updates ##
 Allen
