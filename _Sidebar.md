@@ -3,6 +3,7 @@
 - [Home](https://github.com/zenxha/m22-2-social-credit-farmers/wiki)
 - [Policy Document](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Policy-Document)
 - [Deployment](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Deployment)
+- [FRQ Run Guide](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/How-to-Run-Our-FRQs!)
 
 **Weekly Progress**
 - [Week 0 Organize and Design](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Week-0)
