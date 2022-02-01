@@ -7,6 +7,7 @@
 
 **FRQs**
 - [FRQ Run Guide](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/How-to-Run-Our-FRQs!)
+- [Allen Takeaways](https://github.com/zenxha/m22-2-social-credit-farmers/blob/master/docs/miderm.md)
 
 **Weekly Progress**
 - [Week 0 Organize and Design](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Week-0)
