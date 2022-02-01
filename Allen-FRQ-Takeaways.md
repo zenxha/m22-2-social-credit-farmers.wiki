@@ -7,6 +7,10 @@
 - Learned how to use an index as a method of grabbing a string to produce 
 - Learned how to apply booleans onto an HTML form to produce an output with Thymeleaf
 
-## FRQ 4
+## FRQ 5
 - Learned how Array lists work as a means of appending elements to a list
 - Figured out how to use imports to create randomization
+
+## FRQ 6
+- Learned how sorting algorithms worked
+- Learned to check strings and specific letters to perform functions
