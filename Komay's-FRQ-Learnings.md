@@ -13,3 +13,24 @@
 
 ## FRQ 5
 - Figured out how to use existing packages to create new objects that perform functions
+
+## FRQ 6
+- Learned how sorting algorithms worked
+- Learned to check strings and specific letters to perform functions
+
+## FRQ 7
+- Similar to how the password FRQ (unit 4) worked, learned to use randomization based on user input but with strings instead
+- Figured out how to link gist source code onto the html page itself with javascript, made displaying much easier
+
+## FRQ 8
+- Got a much better grasp on iterating through 2d arrays, especially since we needed an algorithm to find the largest int in an 2d array
+- Learned more about input formatting with tables, able to use bootstrap better
+- With managing all the user inputs, I learned how to efficiently label the variables and pass them through
+
+## FRQ 9
+- Learned more about using the Super keyword
+- Got a better understanding of overriding, learned to have better unique implementation
+
+## FRQ 10
+- Figured out how to use parseint on string to int conversions
+- Figured how to iterate through multiple integers and divide them to establish greatest common factors
