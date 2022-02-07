@@ -7,8 +7,8 @@
 
 **FRQs**
 - [FRQ Run Guide](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/How-to-Run-Our-FRQs!)
-- [Allen Takeaways](https://github.com/zenxha/m22-2-social-credit-farmers/blob/master/docs/miderm.md)
-- [Komay Takeaways(https://github.com/zenxha/m22-2-social-credit-farmers/blob/master/Komay's-FRQ-Learnings.md)
+- [Allen Takeaways](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Allen-FRQ-Takeaways)
+- [Komay Takeaways](https://github.com/zenxha/m22-2-social-credit-farmers/blob/master/Komay's-FRQ-Learnings.md)
 
 **Weekly Progress**
 - [Week 0 Organize and Design](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Week-0)
