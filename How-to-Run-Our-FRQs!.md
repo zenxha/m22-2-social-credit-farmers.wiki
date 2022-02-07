@@ -9,3 +9,6 @@
 ### Step 3
 - Fill out the input boxes and generate an output!
 - ![FRQ 5 Example](https://files.catbox.moe/temcvw.png)
+### Step 4
+- See the code that drives the site using the show code button!
+![a](http://owo.whats-th.is/6Aij9E5.png)
