@@ -18,4 +18,18 @@
 - Worked with array lists and nested loops to iterate through indexes
 - Learned array list logic like add and subtracting from array lists
 
+## FRQ 7
+- Expanded on string randomization techniques (similar to Unit 4 FRQ)
+- Learned better formatting practice for repl integrated terminal
+
+## FRQ 8
+- Practice 2d array iteration and utilizing many functions to manipulate and create algorithms based on them
+- Naming conventions to ensure that variable names are not mixed up
+
+## FRQ 9
+- Better understood overriding as well as the "super" keyword
+
+## FRQ 10
+- String/Int conversion practice and manipulating both datatypes within the same algorithm
+- Iteration through integer set while retaining proper data types
 
