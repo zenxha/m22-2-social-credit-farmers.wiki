@@ -10,6 +10,7 @@
 - [Allen Takeaways](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Allen-FRQ-Takeaways)
 - [Komay Takeaways](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Komay's-FRQ-Learnings)
 - [Nicholas Takeaways](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Nicholas-FRQ-Takeaways)
+- [Tanmay Takeaways](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Tanmay-FRQ-Takeaways)
 
 **Weekly Progress**
 - [Week 0 Organize and Design](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Week-0)
