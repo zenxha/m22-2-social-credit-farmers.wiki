@@ -10,7 +10,7 @@
 - 2 sides, China and America, with the ping pong ball being a nuke
 - Currently 2 player, but with deployed site we aim to make an online version where each person gains social credit, or have an artificial player instead
 - Score will be based on who wins, could include a timer and depending on length social credit is awarded accordingly
-- ![HTML](https://files.catbox.moe/b58bd1.png)
+- ![HTML](https://files.catbox.moe/hz09x5.png)
 
 ### Usage
 - With a focus on earning social credit, this will provide a more real world application of what they did
