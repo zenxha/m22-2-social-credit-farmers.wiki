@@ -1,0 +1,8 @@
+### Planned MVC
+- Create an input where the user describes their actions they did today
+- We will convert their input to an array, and check for specific words
+- Based on the words detected, we will determine how much social credit they receive
+
+### Usage
+- With a focus on earning social credit, this will provide a more real world application of what they did
+- They will be able to do actions in the real world, and in doing so they can earn social credit on our site, which can be later spent to receive actual physical items
