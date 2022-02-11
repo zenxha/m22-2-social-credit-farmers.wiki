@@ -11,6 +11,7 @@
 - 2 sides, China and America, with the ping pong ball being a nuke
 - Currently 2 player, but with deployed site we aim to make an online version where each person gains social credit, or have an artificial player instead
 - Score will be based on who wins, could include a timer and depending on length social credit is awarded accordingly
+>- Since this is more game focused, we are thinking of using java script as our main method of coding point tallying and the game
 - ![HTML](https://files.catbox.moe/hz09x5.png)
 
 ### Usage
