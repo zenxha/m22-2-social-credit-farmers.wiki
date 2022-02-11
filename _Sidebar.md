@@ -20,4 +20,5 @@
 - [Week 5 PBL showing the How, Theme, Technicals](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Week-5---PBL-showing-the-How,-Theme,-Technicals)
 - [Week 6 Mid Term Vocab](https://github.com/zenxha/m22-2-social-credit-farmers/blob/master/docs/miderm.md)
 - [Week 7 FRQ Showing 1]()
-
+- [Week 8]()
+- [Week 9]()
