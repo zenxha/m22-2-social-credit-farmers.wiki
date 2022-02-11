@@ -1,6 +1,7 @@
 ### Planned MVC
 - Create an input where the user describes their actions they did today
 - We will convert their input to an array, and check for specific words
+>- This will be done by using 2 arrays, one for good words and one for bad. We will iterate through and check if they included those words in their array, and give or take points accordingly
 - Based on the words detected, we will determine how much social credit they receive
 - ![HTML](https://files.catbox.moe/tmiwy5.png)
 
