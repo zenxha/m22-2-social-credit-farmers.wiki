@@ -1,5 +1,9 @@
 # PBL Part 1 Chris and Caleb
-* Brainstorm
+# Brainstorm
+* Social credit ladder to visually display increase or decrease in social credit. 
+* Maze to navigate through decisions to reach the end
+* Social credit account setup
+* Build a portfolio by selecting different options and an auto generator social credit will be given
 
 | Author | Design | Code Plan | How idea fits into general project. |
 | --- | --- | --- | --- |
