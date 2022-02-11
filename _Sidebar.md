@@ -21,4 +21,4 @@
 - [Week 6 Mid Term Vocab](https://github.com/zenxha/m22-2-social-credit-farmers/blob/master/docs/miderm.md)
 - [Week 7 FRQ Showing 1]()
 - [Week 8]()
-- [Week 9]()
+- [Week 9 Komay + Allen](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Week-9-Pair)
