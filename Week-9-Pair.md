@@ -5,6 +5,7 @@
 >- This will be done by using 2 arrays, one for good words and one for bad. We will iterate through and check if they included those words in their array, and give or take points accordingly
 - Based on the words detected, we will determine how much social credit they receive
 - ![HTML](https://files.catbox.moe/tmiwy5.png)
+- As of right now, we are mainly just [checking individual strings](https://github.com/zenxha/m22-2-social-credit-farmers/blob/a87b73218e0734d7faea675b85b2ad7a3ca08bcd/src/main/java/com/social_credit_farming/controllers/ActionsController.java#L22-L23) in the user input, but we plan to [use arrays](https://github.com/zenxha/m22-2-social-credit-farmers/blob/a87b73218e0734d7faea675b85b2ad7a3ca08bcd/src/main/java/com/social_credit_farming/controllers/ActionsController.java#L18-L20) to check for more words in a more efficient way, but we are still learning how to do that
 ##### Nuclear War
 - Ping pong based 2 player game
 - 2 sides, China and America, with the ping pong ball being a nuke
