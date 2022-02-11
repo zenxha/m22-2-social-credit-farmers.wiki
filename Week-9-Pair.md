@@ -2,6 +2,7 @@
 - Create an input where the user describes their actions they did today
 - We will convert their input to an array, and check for specific words
 - Based on the words detected, we will determine how much social credit they receive
+- ![HTML](https://files.catbox.moe/tmiwy5.png)
 
 ### Usage
 - With a focus on earning social credit, this will provide a more real world application of what they did
