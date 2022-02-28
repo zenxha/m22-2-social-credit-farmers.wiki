@@ -11,7 +11,7 @@
 - [Project Theme](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Project-Theme)
 - [Bootstrap Illustration](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Bootstrap-Illustration)
 - [Database](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Database-Overview)
-- [Async Operation]()
+
 
 **FRQs**
 - [FRQ Run Guide](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/How-to-Run-Our-FRQs!)
