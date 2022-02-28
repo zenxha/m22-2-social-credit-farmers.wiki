@@ -9,7 +9,7 @@
 
 - [Allen Ideas and Usage](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Allen-Designs-and-Usage)
 - [Project Theme](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Project-Theme)
-- [Bootstrap Illustration]()
+- [Bootstrap Illustration](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Bootstrap-Illustration)
 - [Database]()
 - [Async Operation]()
 
