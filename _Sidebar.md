@@ -9,7 +9,7 @@
 
 - [Allen Ideas and Usage](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Allen-Designs-and-Usage)
 
-- [Project Theme]()
+- [Project Theme](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/Project-Theme)
 
 **FRQs**
 - [FRQ Run Guide](https://github.com/zenxha/m22-2-social-credit-farmers/wiki/How-to-Run-Our-FRQs!)
